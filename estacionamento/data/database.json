@@ -1,0 +1,92 @@
+{
+  "vagas": {
+    "total": 120,
+    "normais": 90,
+    "especiais": 20,
+    "vip": 10,
+    "ocupadas": 0
+  },
+
+  "clientes": [
+    {
+      "cpf": "12345678901",
+      "nome": "João Silva Santos",
+      "telefone": "(11) 98765-4321",
+      "rg": "12.345.678-9",
+      "dataCadastro": "2026-06-10T10:30:00.000Z"
+    },
+    {
+      "cpf": "98765432100",
+      "nome": "Maria Oliveira Costa",
+      "telefone": "(21) 99876-5432",
+      "rg": "98.765.432-1",
+      "dataCadastro": "2026-06-09T14:15:00.000Z"
+    }
+  ],
+
+  "veiculos": [
+    {
+      "id": 1,
+      "cpf": "12345678901",
+      "placa": "ABC1D23",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "ano": 2022,
+      "cor": "Prata",
+      "tamanho": "medio",
+      "dataCadastro": "2026-06-10T10:35:00.000Z"
+    },
+    {
+      "id": 2,
+      "cpf": "98765432100",
+      "placa": "XYZ4E56",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "ano": 2023,
+      "cor": "Preto",
+      "tamanho": "medio",
+      "dataCadastro": "2026-06-09T14:20:00.000Z"
+    },
+    {
+      "id": 3,
+      "cpf": "12345678901",
+      "placa": "MOT9999",
+      "marca": "Honda",
+      "modelo": "CB 500",
+      "ano": 2021,
+      "cor": "Vermelho",
+      "tamanho": "moto",
+      "dataCadastro": "2026-06-10T09:00:00.000Z"
+    }
+  ],
+
+  "estacionados": [
+    {
+      "id": 101,
+      "placa": "ABC1D23",
+      "cpf": "12345678901",
+      "entrada": "2026-06-10T08:45:00.000Z",
+      "vagaTipo": "normal"
+    },
+    {
+      "id": 102,
+      "placa": "MOT9999",
+      "cpf": "12345678901",
+      "entrada": "2026-06-10T09:10:00.000Z",
+      "vagaTipo": "normal"
+    }
+  ],
+
+  "historico": [
+    {
+      "id": 201,
+      "placa": "XYZ4E56",
+      "cpf": "98765432100",
+      "entrada": "2026-06-09T14:30:00.000Z",
+      "saida": "2026-06-09T18:45:00.000Z",
+      "tempoHoras": 4.25,
+      "valorPago": 42.50,
+      "dataPagamento": "2026-06-09T18:50:00.000Z"
+    }
+  ]
+}
