@@ -58,55 +58,47 @@
       <div id="lista-clientes"></div>
       <div id="veiculos-cliente"></div>
     </section>
-<!-- ENTRADA / SAÍDA -->
-<section id="entrada" class="section hidden">
-  <h2>Entrada e Saída</h2>
-  
-  <input type="text" id="placa-entrada" placeholder="Placa do Veículo" style="padding:10px; width:220px;">
-  <button onclick="registrarEntrada()">Registrar Entrada</button>
-  <button onclick="registrarSaida()">Registrar Saída</button>
-  
-  <h3>Veículos Estacionados:</h3>
-  <div id="lista-estacionados"></div>
-</section>
-<!-- CÁLCULO DE PREÇOS -->
-<section id="precos" class="section hidden">
-  <h2>Cálculo de Preço + Pagamento</h2>
-  
-  <h3>1. Calcular Valor</h3>
-  <select id="tipo-tempo">
-    <option value="horas">Horas</option>
-    <option value="dias">Dias</option>
-    <option value="meses">Meses</option>
-  </select>
-  
-  <input type="number" id="quantidade-tempo" placeholder="Quantidade" step="0.1" value="1">
-  <button onclick="calcularValor()">Calcular Valor</button>
 
-  <div id="calculo-resultado" style="margin: 20px 0; padding: 15px; background: #f0f8ff; border-radius: 8px; min-height: 80px;"></div>
+    <!-- ENTRADA / SAÍDA -->
+    <section id="entrada" class="section hidden">
+      <h2>Entrada e Saída</h2>
+      <input type="text" id="placa-entrada" placeholder="Placa do Veículo" style="padding:10px; width:220px;">
+      <button onclick="registrarEntrada()">Registrar Entrada</button>
+      <button onclick="registrarSaida()">Registrar Saída</button>
+      <h3>Veículos Estacionados:</h3>
+      <div id="lista-estacionados"></div>
+    </section>
 
-  <h3>2. Registrar Pagamento</h3>
-  <input type="text" id="placa-pagamento" placeholder="Placa do Veículo" style="width: 200px;">
-  <button onclick="registrarPagamento()">Registrar Pagamento</button>
-</section>
-  
-  <h3>Registrar Tempo e Pagamento</h3>
-  <select id="tipo-tempo">
-    <option value="horas">Horas</option>
-    <option value="dias">Dias</option>
-    <option value="meses">Meses</option>
-  </select>
-  
-  <input type="number" id="quantidade-tempo" placeholder="Quantidade" step="0.1" value="1">
-  <button onclick="calcularERegistrarPagamento()">Calcular + Registrar Pagamento</button>
-  
-  <div id="calculo-resultado" style="margin-top: 20px; padding: 15px; background: #f0f8ff; border-radius: 8px;"></div>
-</section>
+    <!-- CÁLCULO DE PREÇOS -->
+    <section id="precos" class="section hidden">
+      <h2>Cálculo de Preço + Pagamento</h2>
+      
+      <div class="calculo-container">
+        <div class="calculo-bloco">
+          <h3>1. Calcular Valor</h3>
+          <select id="tipo-tempo">
+            <option value="horas">Horas</option>
+            <option value="dias">Dias</option>
+            <option value="meses">Meses</option>
+          </select>
+          <input type="number" id="quantidade-tempo" placeholder="Quantidade" step="0.1" value="1">
+          <button onclick="calcularValor()">Calcular Valor</button>
+        </div>
+
+        <div id="calculo-resultado" style="margin: 15px 0; padding: 18px; background: #f0f9ff; border-radius: 8px;"></div>
+
+        <div class="calculo-bloco">
+          <h3>2. Registrar Pagamento</h3>
+          <input type="text" id="placa-pagamento" placeholder="Placa do Veículo" style="width: 250px; padding: 10px;">
+          <button onclick="registrarPagamento()">Registrar Pagamento</button>
+        </div>
+      </div>
+    </section>
 
     <!-- RELATÓRIOS -->
     <section id="relatorios" class="section hidden">
       <h2>Relatórios</h2>
-      <button onclick="gerarRelatorioCompleto()">Gerar Relatório Completo</button>
+      <button onclick="mostrarRelatorios()">Gerar Relatório Completo</button>
       <div id="relatorio-container"></div>
     </section>
   </main>
